@@ -1,17 +1,29 @@
-body {
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: stretch;
-  width: 100vw;
-  height: 100vh;
-}
-
 #root {
   margin: 0;
   min-width: 100%;
   min-height: 100vh;
   background: black;
   padding: 0;
+  flex: 1;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
 }
